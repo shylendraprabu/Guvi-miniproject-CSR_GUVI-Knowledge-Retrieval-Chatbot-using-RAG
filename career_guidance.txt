@@ -1,0 +1,7 @@
+Choosing the right learning path depends on your interests and career goals.
+
+If you enjoy logic and problem-solving, start with Python and Data Structures.  
+If you’re interested in AI, move on to Machine Learning and Deep Learning.  
+If you prefer web or app creation, explore Full Stack Development.
+
+GUVI provides structured career paths and mentor support to help learners transition from beginner to professional-level roles in the tech industry.

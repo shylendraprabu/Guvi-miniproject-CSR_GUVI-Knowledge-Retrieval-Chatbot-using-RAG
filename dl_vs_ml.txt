@@ -1,0 +1,7 @@
+Deep Learning (DL) is a subset of Machine Learning that uses neural networks with multiple layers to automatically learn representations from large datasets.
+
+While traditional Machine Learning often requires manual feature extraction, Deep Learning models can discover these features autonomously. For example, in image recognition, a deep neural network can learn to identify edges, shapes, and objects without human guidance.
+
+However, Deep Learning models require significantly more data and computational power compared to classical ML algorithms. GPUs and TPUs accelerate training of deep models.
+
+Popular frameworks for Deep Learning include TensorFlow, Keras, and PyTorch. Use cases include speech recognition, computer vision, and autonomous vehicles.

@@ -1,0 +1,11 @@
+Python is a versatile, high-level programming language widely used in software development, data science, and artificial intelligence. It emphasizes code readability and simplicity, following an object-oriented approach.
+
+Key concepts in Python include variables, data types, control structures, functions, and modules. Python’s extensive standard library and third-party packages make it ideal for rapid prototyping and automation.
+
+Popular frameworks such as Django and Flask simplify web development, while NumPy and Pandas are essential for data analysis. Python’s syntax uses indentation instead of braces, which helps enforce clean, readable code.
+
+Example:
+for i in range(5):
+    print("Hello, GUVI learners!")
+
+Python supports both procedural and object-oriented programming paradigms.
